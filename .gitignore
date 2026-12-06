@@ -1,0 +1,6 @@
+build/
+*.zip
+*.exe
+*.pdb
+*.o
+test_truco
